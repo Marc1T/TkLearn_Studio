@@ -7,56 +7,64 @@
 
 **TkLearn Studio** est un IDE pédagogique conçu pour apprendre la création d'interfaces graphiques avec Python et Tkinter. Il offre un environnement interactif avec prévisualisation en temps réel et assistance IA.
 
-![TkLearn Studio Screenshot](assets/screenshot.png)
+![TkLearn Studio Screenshot](assets/interface_overview.png)
 
 ---
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-### 🖥️ Éditeur de Code
+### Éditeur de Code
+
 - Coloration syntaxique Python (mots-clés, chaînes, commentaires, nombres)
 - Thème sombre style VS Code
 - Support Undo/Redo (50 actions)
 - Défilement horizontal et vertical
 
-### 👁️ Aperçu en Temps Réel
+### Aperçu en Temps Réel
+
 - Exécution instantanée du code Tkinter
 - Variable `root` automatiquement disponible
 - Pas besoin de `tk.Tk()` ni `mainloop()`
 
-### 💻 Console Intégrée
+### Console Intégrée
+
 - Messages colorés (succès, erreur, avertissement, info)
 - Horodatage automatique
 - Limite de 500 lignes
 
-### 📚 Leçons Interactives
+### Leçons Interactives
+
 - **Label** : Affichage de texte
 - **Button** : Boutons et événements
 - **Entry** : Champs de saisie
 - **Grid** : Disposition en grille
 
-### 🤖 Assistant IA (Mistral)
+### Assistant IA (Mistral)
+
 - Correction automatique du code
 - Génération de code à partir de descriptions en langage naturel
 - Explications détaillées des corrections
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prérequis
+
 - Python 3.8 ou supérieur
 - pip (gestionnaire de paquets Python)
 
 ### Étapes
 
 1. **Cloner le dépôt**
+
 ```bash
 git clone https://github.com/votre-utilisateur/tklearn-studio.git
 cd tklearn-studio
 ```
 
 2. **Installer les dépendances**
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -64,30 +72,32 @@ pip install -r requirements.txt
 3. **Configurer l'IA (optionnel)**
 
 Créez un fichier `.env` à la racine :
+
 ```env
 MISTRAL_API_KEY=votre_cle_api_mistral
 ```
 
 4. **Lancer l'application**
+
 ```bash
 python main.py
 ```
 
 ---
 
-## ⌨️ Raccourcis Clavier
+## Raccourcis Clavier
 
-| Raccourci | Action |
-|-----------|--------|
-| `F5` | Exécuter le code |
-| `Ctrl+N` | Nouveau fichier |
-| `Ctrl+O` | Ouvrir un fichier |
-| `Ctrl+S` | Enregistrer |
-| `Ctrl+Shift+S` | Enregistrer sous |
+| Raccourci        | Action            |
+| ---------------- | ----------------- |
+| `F5`           | Exécuter le code |
+| `Ctrl+N`       | Nouveau fichier   |
+| `Ctrl+O`       | Ouvrir un fichier |
+| `Ctrl+S`       | Enregistrer       |
+| `Ctrl+Shift+S` | Enregistrer sous  |
 
 ---
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 ```
 tklearn_studio/
@@ -126,7 +136,7 @@ tklearn_studio/
 
 ---
 
-## 🎨 Architecture MVC
+## Architecture MVC
 
 TkLearn Studio suit le patron **Modèle-Vue-Contrôleur** :
 
@@ -136,7 +146,7 @@ TkLearn Studio suit le patron **Modèle-Vue-Contrôleur** :
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Constantes principales (`src/utils/constants.py`)
 
@@ -154,7 +164,7 @@ COLOR_ERROR = "#DC3545"       # Rouge erreur
 
 ---
 
-## 📝 Exemple d'utilisation
+## Exemple d'utilisation
 
 ```python
 # Ce code s'exécute dans TkLearn Studio
@@ -185,7 +195,7 @@ bouton.pack()
 
 ---
 
-## 🤝 Contribution
+## Contribution
 
 Les contributions sont les bienvenues ! N'hésitez pas à :
 
@@ -197,19 +207,19 @@ Les contributions sont les bienvenues ! N'hésitez pas à :
 
 ---
 
-## 📄 Licence
+## Licence
 
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ---
 
-## 👨‍💻 Auteur
+## Auteur
 
-**[Votre Nom]** - Projet TP 03 - 4AS2
+**NANKOULI Marc Thierry** - Projet TP 03 - 4AS2
 
 ---
 
-## 🙏 Remerciements
+## Remerciements
 
 - [Python](https://www.python.org/) pour le langage
 - [Tkinter](https://docs.python.org/3/library/tkinter.html) pour la bibliothèque GUI
