@@ -1,0 +1,17 @@
+# Variables d'environnement
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Scripts sauvegardés par l'utilisateur
+data/saved_scripts/
+
+# Fichiers de log
+*.log
